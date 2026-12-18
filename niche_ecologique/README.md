@@ -7,13 +7,11 @@ Données d'entrée pour un modèle de niche (MaxEnt) : occurrences d'*Anopheles*
 | Élément | Description |
 |---|---|
 | `donnees/occurrences/` | 33 occurrences géoréférencées (1997-2024), shapefile et CSV, WGS 84 |
-| `telecharger_worldclim_stp.py` | Télécharge WorldClim 2.1 et crée les 19 GeoTIFF |
-| `donnees/worldclim/` | BIO1 à BIO19, environ 1 km, moyenne 1970-2000. **Non publié ici**, à créer avec le script |
+| `donnees/worldclim/` | BIO1 à BIO19, environ 1 km, moyenne 1970-2000. **Non publié ici** |
 
-## Recréer les rasters
+## Variables climatiques
 
-    pip install requests rasterio
-    python telecharger_worldclim_stp.py
+Fichier source : https://geodata.ucdavis.edu/climate/worldclim/2_1/tiles/iso/STP_wc2.1_30s_bio.tif (19 bandes)
 
 WorldClim n'autorise pas la redistribution de ses données sans accord préalable : le dossier `donnees/worldclim/` est donc ignoré par Git.
 

@@ -1,3 +1,2 @@
 # WorldClim : redistribution interdite sans autorisation (https://www.worldclim.org/about.html)
-# Les rasters restent en local ; les recréer avec telecharger_worldclim_stp.py
 donnees/worldclim/
