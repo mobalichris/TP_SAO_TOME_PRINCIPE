@@ -1,0 +1,34 @@
+ID,ESPECE,ESP_SRC,LAT,LON,ILE,LOCALITE,AN_DEB,AN_FIN,MOIS_DEB,MOIS_FIN,METHODE,N_IND,PRECISION,XY_UNIQ,BASE,ID_SRC,REF,NOTE
+1,Anopheles coluzzii,An. gambiae,0.345,6.731,São Tomé,,1997,1997,12.0,12.0,repos extérieur,,site,1,Malaria Atlas Project,3556,Pinto 2000 Acta Trop,identification : morphologie
+2,Anopheles coluzzii,An. gambiae,0.034,6.532,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10037,Pinto 2002 Mol Ecol,identification : PCR
+3,Anopheles coluzzii,An. gambiae,1.6833,7.4333,Príncipe,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10038,Pinto 2002 Mol Ecol,identification : PCR
+4,Anopheles coluzzii,An. gambiae,0.335,6.746,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10039,Pinto 2002 Mol Ecol,identification : PCR
+5,Anopheles coluzzii,An. coluzzii,0.36,6.56,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10464,Pinto 2003 Heredity,identification : PCR
+6,Anopheles coluzzii,An. coluzzii,0.3383,6.7253,São Tomé,,1997,1997,5.0,5.0,piège lumineux,,site,1,Malaria Atlas Project,10465,Pinto 2003 Heredity,identification : PCR
+7,Anopheles coluzzii,An. coluzzii,0.3383,6.7253,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,0,Malaria Atlas Project,10466,Pinto 2003 Heredity,identification : PCR
+8,Anopheles coluzzii,An. coluzzii,0.3383,6.7253,São Tomé,,1999,1999,5.0,5.0,piège lumineux,,site,0,Malaria Atlas Project,10467,Pinto 2003 Heredity,identification : PCR
+9,Anopheles coluzzii,An. coluzzii,0.335,6.722,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10468,Pinto 2003 Heredity,identification : PCR
+10,Anopheles coluzzii,An. coluzzii,0.205,6.711,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10469,Pinto 2003 Heredity,identification : PCR
+11,Anopheles coluzzii,An. coluzzii,0.132,6.646,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10470,Pinto 2003 Heredity,identification : PCR
+12,Anopheles coluzzii,An. coluzzii,0.033,6.533,São Tomé,,1998,1998,3.0,5.0,capture sur homme,,site,1,Malaria Atlas Project,10471,Pinto 2003 Heredity,identification : PCR
+13,Anopheles coluzzii,An. gambiae,0.3383,6.7253,São Tomé,,1997,1999,4.0,4.0,inconnue,,site,0,Malaria Atlas Project,12676,Charlwood 2002 J Vector Ecol,identification : inconnue
+14,Anopheles coluzzii,An. gambiae,0.338,6.7261,São Tomé,,1998,1998,3.0,5.0,inconnue,,site,1,Malaria Atlas Project,31849,Charlwood 2002 Med Vet Entomol,identification : inconnue
+15,Anopheles coluzzii,An. coluzzii,0.335,6.746,São Tomé,,1998,1998,6.0,6.0,inconnue,,site,0,Malaria Atlas Project,32261,della Torre 2001 Insect Mol Biol,identification : PCR
+16,Anopheles coluzzii,An. gambiae,0.335,6.746,São Tomé,,1997,1998,4.0,5.0,piège lumineux + repos intérieur,,site,0,Malaria Atlas Project,32598,Sousa 2001 J Med Entomol,identification : inconnue
+17,Anopheles coluzzii,An. gambiae,0.335,6.746,São Tomé,,1998,1998,3.0,5.0,piège lumineux + repos intérieur,,site,0,Malaria Atlas Project,32599,Sousa 2001 J Med Entomol,identification : inconnue
+18,Anopheles coluzzii,An. coluzzii,0.405,6.686,São Tomé,,2002,2003,,,repos intérieur,,site,1,Malaria Atlas Project,40418,Slotman 2006 Genetics,identification : inconnue
+19,Anopheles coluzzii,An. gambiae,0.335,6.746,São Tomé,,1997,1997,,,inconnue,,site,0,Malaria Atlas Project,42273,Pombi 2008 BMC Evol Biol,identification : morphologie
+20,Anopheles coluzzii,An. coluzzii,0.335,6.746,São Tomé,,2004,2004,,,collecte larvaire,,site,0,Malaria Atlas Project,50976,Santolamazza 2008 Malar J,identification : inconnue
+21,Anopheles coluzzii,An. coluzzii,1.6333,7.4167,Príncipe,,1998,1998,,,collecte larvaire,,site,1,Malaria Atlas Project,50977,Santolamazza 2008 Malar J,identification : inconnue
+22,Anopheles coluzzii,An. coluzzii,0.2042,6.706,São Tomé,Alto Doro,2017,2017,,,spécimens séquencés,9.0,site,1,NCBI BioSample,SAMN14119573-SAMN14119581,PRJNA607000,
+23,Anopheles coluzzii,An. coluzzii,1.63875,7.42418,Príncipe,Principe,2017,2017,,,spécimens séquencés,10.0,site,1,NCBI BioSample,SAMN14119582-SAMN14119591,PRJNA607000,
+24,Anopheles coluzzii,An. gambiae s.s.,0.33998,6.72446,São Tomé,Água Grande,2018,2018,9.0,12.0,capture sur homme,,site,1,Article PMC,PMC8295031,doi:10.3389/fcimb.2021.633905,
+25,Anopheles coluzzii,An. gambiae s.s.,0.06685,6.53714,São Tomé,Cauê,2018,2018,9.0,12.0,capture sur homme,,site,1,Article PMC,PMC8295031,doi:10.3389/fcimb.2021.633905,
+26,Anopheles coluzzii,An. gambiae s.s.,0.27986,6.50967,São Tomé,Lembá,2018,2018,9.0,12.0,capture sur homme,,site,1,Article PMC,PMC8295031,doi:10.3389/fcimb.2021.633905,
+27,Anopheles coustani,An. coustani,0.3667,6.7,São Tomé,,2019,2019,12.0,12.0,capture sur homme,1.0,minute d'arc (~2 km),1,Article PMC,PMC7782027,doi:10.1080/23802359.2020.1823273,coordonnée publiée 0°22'N 6°42'E
+28,Anopheles coluzzii,An. gambiae s.s.,0.3167,6.7167,São Tomé,Riboque,1997,1997,,,,14.0,minute d'arc (~2 km),1,Article PMC,PMC3637158,doi:10.1371/journal.pone.0062964,échantillon probablement issu des mêmes enquêtes que MAP
+29,Anopheles coluzzii,An. gambiae s.s.,0.3167,6.7167,São Tomé,Riboque,2004,2004,,,,12.0,minute d'arc (~2 km),0,Article PMC,PMC3637158,doi:10.1371/journal.pone.0062964,
+30,Anopheles coluzzii,An. gambiae s.s.,1.6333,7.4167,Príncipe,Rua dos Trabalhadores,1998,1998,,,,13.0,minute d'arc (~2 km),0,Article PMC,PMC3637158,doi:10.1371/journal.pone.0062964,échantillon probablement issu des mêmes enquêtes que MAP
+31,Anopheles coluzzii,An. coluzzii,0.3444,6.7134,São Tomé,Água Grande,2022,2023,,,capture d'adultes (marquage-recapture),,zone d'étude (1-3 km),1,Article PMC,PMC13161557,doi:10.1093/jme/tjag067,point de lâcher ; captures sauvages dans la zone autour
+32,Anopheles coluzzii,An. coluzzii,1.6401,7.4207,Príncipe,Santo António,2022,2023,,,capture d'adultes (marquage-recapture),,zone d'étude (1-3 km),1,Article PMC,PMC13161557,doi:10.1093/jme/tjag067,point de lâcher ; captures sauvages dans la zone autour
+33,Anopheles coluzzii,An. coluzzii,0.32506,6.73424,São Tomé,Bairro Verde,2023,2024,,,collecte larvaire,,village,1,FigShare,35352440,doi:10.1186/s12936-026-06137-y,coordonnée du gîte 1 ; présence établie à l'échelle du village (32 gîtes suivis)
